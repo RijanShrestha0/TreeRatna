@@ -8,7 +8,7 @@ body {
 
 .hero {
   position: relative;
-  text-align: center;
+  text-align: left;
   color: #fff;
 }
 
@@ -41,6 +41,12 @@ body {
     font-size: 1.1rem;
 }
 
+.why-us-text {
+    padding: 20px 15%;
+    margin-top: 70px;
+    text-align: justify;
+    font-size: 1.1rem;
+}
 
 .trust, .footer {
   padding: 40px 20%;
@@ -48,7 +54,7 @@ body {
 }
 
 .intro {
-    padding: 50px 10%;
+    padding: 50px 15%;
     text-align: justify;
 }
 
@@ -99,6 +105,7 @@ body {
   display: flex;
   align-items: center;
   gap: 18px;
+  text-align: right;
   /* border: 1px; */
   border-radius: 10px;
   padding: 16px;
@@ -174,17 +181,26 @@ body {
 .footer {
   background: #0b8f49;
   color: #fff;
-  padding: 60px 10%;
+  padding: 10px 10%;
 }
 
 .footer h2 {
   margin-top: 25px;
-  font-size: 2rem;
+  font-size: 3rem;
 }
 
 .footer .small {
-  font-size: 1.2rem;
+    margin-top: -30px;
+  font-size: 1.6rem;
   font-weight: 400;
+}
+
+.footer-text {
+  padding: 40px 15%;
+  margin-top: 70px;
+  margin-bottom: 100px;
+  text-align: left;
+  font-size: 1.1rem;
 }
 
 /* Responsive */
